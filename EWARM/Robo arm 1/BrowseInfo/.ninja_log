@@ -1,0 +1,88 @@
+# ninja log v5
+392	1414	7866387126310877	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_exti.pbi	6edb530009e1d6d3
+47	277	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_flash_ramfunc.xcl	a6bbd38250f1b19e
+1409	1875	7866387130941724	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_flash.pbi	d2cf2bae99fcb200
+58	282	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_flash.xcl	ae0629aaec50fa5
+634	1401	7866387126226691	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_dma_ex.pbi	bceb9f078689176c
+42	376	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_exti.xcl	329c7883ba6a8b87
+52	304	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_pcd.xcl	d2ffa8846ac592da
+282	367	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_pwr_ex.xcl	b059a086532ef76a
+1435	1924	7866387131389161	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_flash_ramfunc.pbi	9b77dc36d0fecdce
+368	466	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_rcc.xcl	69f2ebba2893e293
+65	335	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_flash_ex.xcl	d3a57308ae84522a
+33	357	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/stm32l4xx_hal_msp.xcl	a7a41586d5a5f98c
+278	362	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_gpio.xcl	e7e25e0dccae7215
+1	391	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.xcl	983b39804ac18d25
+305	423	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_rcc_ex.xcl	af06fe6cbde8d3b9
+38	429	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/stm32l4xx_it.xcl	e1df2c6a730ed549
+336	436	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_pcd_ex.xcl	54aab7865f632dc7
+357	449	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_pwr.xcl	e93f0b760e26615b
+377	473	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_ll_usb.xcl	7c7f36bccbe46244
+363	461	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_tim.xcl	afdc97c34d91a723
+429	538	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_tim_ex.xcl	68cc554b6a468758
+436	543	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_uart_ex.xcl	ce9c472b02f03b8c
+461	549	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_uart.xcl	3fa7b37a3871035e
+467	559	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_cortex.xcl	b4ff33b99fc8d301
+474	571	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_dma.xcl	98f63fa782426867
+538	625	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal.xcl	e70376f83fc382d8
+572	1428	7866387126490150	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_dma.pbi	6ae0cbd474968e2c
+544	633	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_dma_ex.xcl	779130fd84876ed9
+550	638	7866387110000000	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/CMSIS/system_stm32l4xx.xcl	543a52360040ef9a
+423	1373	7866387125929545	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/stm32l4xx_hal_msp.pbi	db7c0df44e706150
+638	1408	7866387126310877	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/CMSIS/system_stm32l4xx.pbi	2dd392541280cf9e
+2	385	7869940000197150	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+626	1440	7866387126531747	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal.pbi	b11798299a157137
+560	1446	7866387126590854	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/stm32l4xx_it.pbi	64be1821ee0409b2
+1375	1890	7866387131131627	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_cortex.pbi	7e9bba4e71d2089f
+1415	1941	7866387131659718	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_gpio.pbi	9af7c8f625ba89ac
+1950	2482	7866387137030533	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_rcc_ex.pbi	e754d6a284f2dafb
+1448	1948	7866387131711215	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_pwr.pbi	c01370b0ccd3059
+1441	1955	7866387131751387	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_pcd_ex.pbi	d0a1ee45b161d46d
+1403	1962	7866387131791548	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_pcd.pbi	f75a46799b66b986
+1925	2427	7866387136509483	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_tim_ex.pbi	91ba9db377efdcc0
+1429	1967	7866387131853270	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_flash_ex.pbi	dfba227f72bd647a
+1876	2378	7866387136016461	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_uart_ex.pbi	92aee4544243e679
+1943	2458	7866387136813976	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_uart.pbi	639a98c265c921e3
+1891	2386	7866387136091562	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_pwr_ex.pbi	808e7cac24ff5646
+1963	2480	7866387137030533	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_rcc.pbi	6368d0298b5d6caa
+2388	2805	7866387140289530	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_ll_usb.pbi	abbcf9e1941b4158
+1957	2487	7866387137090769	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Drivers/STM32L4xx_HAL_Driver/stm32l4xx_hal_tim.pbi	6aa925a81cf5d697
+386	851	7869940004903100	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+2379	2858	7866387140791644	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part1.pbi	2b4914f2175aaf91
+2428	2909	7866387141292698	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part2.pbi	ffa5c2a336c207e7
+1194	2533	7869940021300560	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
+2806	3197	7866387144190739	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part4.pbi	d2e32816c4c7f9ed
+2488	2978	7866387142009570	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part3.pbi	778d7dd9bc592d25
+852	1193	7869940008282366	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+2	374	7869940478567689	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+375	837	7869940483259854	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+838	1167	7869940486567940	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+1168	2513	7869940499690069	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
+3	393	7869941008570312	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+394	835	7869941012989441	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+3	323	7869941069685041	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+324	1642	7869941082488919	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
+3	406	7869941489689043	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+407	878	7869941494484129	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+879	1218	7869941497869555	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+1219	2599	7869941511272876	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
+3	369	7869942672991090	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+370	810	7869942677448425	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+811	1141	7869942680778337	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+1142	2440	7869942693366697	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
+3	484	7869943805266273	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+485	938	7869943809814157	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+939	1258	7869943813009506	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+1259	2590	7869943825964765	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
+3	376	7869944436196589	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+377	838	7869944440825726	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+839	1167	7869944444106375	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+1168	2501	7869944457138434	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
+3	363	7869944914227744	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+364	793	7869944918539438	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+794	1099	7869944921597647	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+1101	2374	7869944934023009	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
+2	359	7869945441326800	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Application/User/Core/main.pbi	b90227064dcd7534
+360	782	7869945445568706	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1_part0.pbi	f6710e6babd99530
+784	1095	7869945448692559	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbd	4f0ee25514bff49a
+1096	2368	7869945461126775	C:/Users/bs4586/OneDrive - Univerza v Ljubljani/Desktop/Robo arm 1/EWARM/Robo arm 1/BrowseInfo/Robo arm 1.pbw	6006f7485ab6416a
